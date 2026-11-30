@@ -54,10 +54,20 @@ Sitede hiçbir yerde oy sayısı yok. Teknik olarak da kapalı:
 Sonuçları görmek için repo **dışındaki** yerel panel kullanılır:
 
 ```
-...\siteler\bbö\compec-sonuclar.html
+...\siteler\bbö\sonuclari-ac.bat        ← bunu çift tıkla (önerilen)
+...\siteler\bbö\compec-sonuclar.html    ← panelin kendisi
 ```
 
-Bu dosya GitHub'a gitmez, siteye yüklenmez. Çift tıklayıp aç, yönetici anahtarını gir.
+`.bat` dosyası küçük bir yerel sunucu açıp paneli tarayıcıda gösterir; HTML'i
+doğrudan çift tıklamak da çalışır, ama bazı tarayıcılar `file://` sayfalarından
+yapılan isteklere karışabildiği için `.bat` daha güvenli yol. İş bitince siyah
+pencereyi kapat (sunucu durur).
+
+Bu dosyaların ikisi de GitHub'a gitmez, siteye yüklenmez.
+
+Panel yönetici anahtarını ilk girişten sonra tarayıcıda hatırlar; her açılışta
+tekrar yazman gerekmez ("Anahtarı unut" ile silebilirsin). Sonuçları CSV olarak
+da indirebilirsin.
 
 Yönetici anahtarının yalnızca SHA-256 özeti veritabanında tutulur. Değiştirmek için
 SQL Editor'de:
